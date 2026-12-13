@@ -16,7 +16,9 @@ Tested on Windows in the Hermes Desktop chat layout with a right panel button. T
 
 Run `node --check plugin.js` with Node 22.12+ for a syntax check. In Desktop, click **Hide left navigation**, confirm the workspace expands and the chat list stays unchanged, then click **Show left navigation**. Disable the plugin to restore the standard toolbar.
 
-## Related plugin
+## Related plugins
+
+[Click to Send](https://github.com/nanan00/click-to-send) makes Enter insert a new line and keeps the chat editor compact. Use the Send button to submit.
 
 [Persistent Chat Tabs](https://github.com/nanan00/persistent-chat-tabs) adds independent blank drafts, compact tab titles and horizontal wheel scrolling. The two plugins work independently.
 
