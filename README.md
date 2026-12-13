@@ -16,6 +16,10 @@ Tested on Windows in the Hermes Desktop chat layout with a right panel button. T
 
 Run `node --check plugin.js` with Node 22.12+ for a syntax check. In Desktop, click **Hide left navigation**, confirm the workspace expands and the chat list stays unchanged, then click **Show left navigation**. Disable the plugin to restore the standard toolbar.
 
+## Related plugin
+
+[Persistent Chat Tabs](https://github.com/nanan00/persistent-chat-tabs) adds independent blank drafts, compact tab titles and horizontal wheel scrolling. The two plugins work independently.
+
 ## License
 
 [MIT](LICENSE).
